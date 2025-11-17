@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronMotor| Custom Car Wall Decor | Same-Day Shipping</title>
+    <meta name="description" content="Minimalist sports car wall art in UAE. Custom designs, same-day shipping Dubai/Abu Dhabi. Affordable luxury car decor for enthusiasts.">
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="js/auth-check.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <svg width="200" height="60" viewBox="0 0 200 60">
+                    <text x="100" y="40" text-anchor="middle" font-family="'Brush Script MT', cursive" 
+                        font-size="32" fill="#171717" style="font-style: italic;">IronMotor</text>
+                    <path d="M60 45 L140 45" stroke="#dc2626" stroke-width="2"/>
+                    </svg>
+                </a>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#" class="nav-link cart-toggle">
+                    Cart <span class="cart-count">0</span>
+                </a></li>
+                <li class="nav-item"><a href="#" class="nav-link" onclick="logout()">Logout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Premium Car Wall Art</h1>
+            <p class="hero-subtitle">Customizable • Same-Day Shipping • UAE Made</p>
+            <div class="hero-badge">🚗 Same-Day Delivery Across UAE</div>
+            <div class="hero-buttons">
+                <a href="shop.html" class="btn btn-primary">Shop Collection</a>
+                <a href="about.html" class="btn btn-secondary">Custom Design</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="car-slider">
+                <img src="images/Ferrarif40.jpg" alt="Sports Car Wall Decor" class="active">
+                <img src="images/Lamborghini.jpg" alt="Luxury Car Art">
+                <img src="images/Mercedes 190 evo.jpg" alt="Custom Car Design">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Same-Day Shipping</h3>
+                    <p>Order by 2PM, get it today in Dubai & Abu Dhabi</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Fully Customizable</h3>
+                    <p>Choose car model, frame color, and size</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>Premium Quality</h3>
+                    <p>Locally crafted with premium materials</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affordable Luxury</h3>
+                    <p>40% cheaper than imported alternatives</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured Collection</h2>
+            <div class="products-grid">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+            <div class="text-center">
+                <a href="shop.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be loaded here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">AED 0.00</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay"></div>
+
+
+    <script src="js/script.js"></script>
+    <script>
+    // Check if user is authenticated
+    if (!localStorage.getItem('user')) {
+        window.location.href = 'auth.html';
+    }
+    </script>
+</body>
+</html>
